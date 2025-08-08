@@ -392,14 +392,14 @@ const Page = () => {
           )}
         >
           Made by{" "}
-          <a
-            href="http://anish7.me"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:underline hover:text-primary duration-300 transition-all"
-          >
-            Anish
-          </a>
+                     <a
+             href="https://github.com/tejass21"
+             target="_blank"
+             rel="noopener noreferrer"
+             className="hover:underline hover:text-primary duration-300 transition-all"
+           >
+             Tejas Bachute
+           </a>
         </p>
       </section>
     </div>
