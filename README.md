@@ -1,8 +1,8 @@
-# ResearchX ✨📚 - AI-Powered Document Research Generator
+# Rexus AI ✨📚 - AI-Powered Document Research Generator
 
 ![alt text](src/app/opengraph-image.png)
 
-Generate comprehensive research documents instantly with the power of AI. Whether you're a student, researcher, or professional, ResearchX simplifies the research process and saves you time.
+Generate comprehensive research documents instantly with the power of AI. Whether you're a student, researcher, or professional, Rexus AI simplifies the research process and saves you time.
 
 ## ✨ Features
 
@@ -34,8 +34,8 @@ Generate comprehensive research documents instantly with the power of AI. Whethe
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/Xeven777/ai-research.git
-   cd ai-research
+   git clone https://github.com/tejass21/Rexus-AI.git
+   cd Rexus-AI
    ```
 
 2. Install dependencies:
@@ -75,7 +75,7 @@ Generate comprehensive research documents instantly with the power of AI. Whethe
 
 ## 🤝 Contributing
 
-Contributions are welcome! Feel free to open issues or submit pull requests to help improve ResearchX.
+Contributions are welcome! Feel free to open issues or submit pull requests to help improve Rexus AI.
 
 ## 📄 License
 
@@ -83,7 +83,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 👤 Contact
 
-Created by [Anish Biswas](https://github.com/Xeven777) - Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/anishbiswas777/)!
+Created by [Tejas Bachute](https://github.com/tejass21/Rexus-AI.git) - Feel free to reach out on!
 
 ---
 

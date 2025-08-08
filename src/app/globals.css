@@ -286,6 +286,24 @@
   box-shadow: 0 -10px 50px #fcc1201c;
 }
 
+@keyframes gradient-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.gradient-animate {
+  background: linear-gradient(-45deg, rgba(247, 197, 60, 0.1), rgba(139, 92, 246, 0.1), rgba(247, 197, 60, 0.1), rgba(139, 92, 246, 0.1));
+  background-size: 400% 400%;
+  animation: gradient-shift 15s ease infinite;
+}
+
 .text-focus {
   -webkit-animation: text-focus-in 1s cubic-bezier(0.55, 0.085, 0.68, 0.53) both;
   animation: text-focus-in 1s cubic-bezier(0.55, 0.085, 0.68, 0.53) both;

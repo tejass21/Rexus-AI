@@ -3,14 +3,14 @@ import { Lora } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "next-themes";
 import ToasterwithTheme from "@/components/ui/ToasterwithTheme";
-import { unstable_ViewTransition as ViewTransition } from "react";
 import Navbar from "@/components/Navbar";
+import ScrollToTop from "@/components/ui/ScrollToTop";
 
 const font = Lora({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "AI Document Research",
-  description: "Generate whole research documents using AI instantly✨🔖",
+  title: "Rexus AI - AI-Powered Document Research Generator",
+  description: "Generate comprehensive research documents instantly with the power of AI. Perfect for students, researchers, and professionals.✨🔖",
 };
 
 export default function RootLayout({
@@ -19,12 +19,19 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body className={font.className}>
-        <ThemeProvider attribute="class">
+        <ThemeProvider 
+          attribute="class" 
+          defaultTheme="system" 
+          enableSystem 
+          disableTransitionOnChange
+          suppressHydrationWarning
+        >
           <Navbar />
-          <ViewTransition>{children}</ViewTransition>
+          {children}
           <ToasterwithTheme />
+          <ScrollToTop />
         </ThemeProvider>
       </body>
     </html>

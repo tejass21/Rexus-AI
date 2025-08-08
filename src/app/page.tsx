@@ -109,7 +109,7 @@ const Page = () => {
     <div className="min-h-screen flex flex-col w-full dark:bg-neutral-900">
       {/* Hero Section */}
       <section className="relative w-full py-24 min-h-dvh flex flex-col items-center justify-center overflow-hidden">
-        <div className="absolute -top-40 left-1/2 -translate-x-1/2 lg:w-2/3 h-72 bg-primary/20 rounded-full blur-[300px]" />
+                 <div className="absolute -top-40 left-1/2 -translate-x-1/2 lg:w-2/3 h-72 gradient-animate rounded-full blur-[300px]" />
         <div className="container px-4 md:px-6 flex flex-col items-center text-center gap-6 pt-8 md:pt-12">
           <m.div
             initial={{ opacity: 0, y: 20 }}
@@ -132,13 +132,13 @@ const Page = () => {
                 />
                 <p className="inline relative z-20">Research</p>
               </span>
-              <Sparkles
-                className="size-12 animate-pulse md:inline hidden"
-                strokeWidth={1.1}
-                fillOpacity={1}
-                fill="#E1B10D"
-                stroke="#E1B10D"
-              />
+                             <Sparkles
+                 className="size-12 animate-pulse md:inline hidden hover:scale-110 transition-transform duration-300"
+                 strokeWidth={1.1}
+                 fillOpacity={1}
+                 fill="#E1B10D"
+                 stroke="#E1B10D"
+               />
             </h1>
             <p className="text-base md:text-xl text-muted-foreground max-w-4xl mt-2">
               Generate comprehensive research documents instantly with the power
@@ -152,15 +152,15 @@ const Page = () => {
             transition={{ duration: 0.5, delay: 0.6 }}
             className="flex flex-col sm:flex-row gap-4 mt-6"
           >
-            <Link href="/gen">
-              <Button
-                size="lg"
-                className="rounded-full px-8 gap-2 text-lg group glow"
-              >
-                Start Generating
-                <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
-              </Button>
-            </Link>
+                         <Link href="/gen">
+               <Button
+                 size="lg"
+                 className="rounded-full px-8 gap-2 text-lg group glow hover:scale-105 transition-all duration-300"
+               >
+                 Start Generating
+                 <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
+               </Button>
+             </Link>
           </m.div>
 
           <m.div
@@ -252,10 +252,10 @@ const Page = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {features.map((feature, index) => (
-              <Card
-                key={`feature-${index}`}
-                className="bg-card/50 backdrop-blur-sm border-primary/10 overflow-hidden group hover:shadow-md transition-all duration-300"
-              >
+                             <Card
+                 key={`feature-${index}`}
+                 className="bg-card/50 backdrop-blur-sm border-primary/10 overflow-hidden group hover:shadow-md hover:scale-105 transition-all duration-300 cursor-pointer"
+               >
                 <div className="absolute top-0 left-0 w-20 h-20 bg-yellow-400/50 -z-10 group-hover:translate-x-10 group-hover:translate-y-10 transition-transform duration-500 blur-3xl"></div>
                 <CardHeader className="pb-2">
                   <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-2">
@@ -328,7 +328,7 @@ const Page = () => {
                 "text-3xl md:text-6xl font-bold mb-4"
               )}
             >
-              Why Choose ResearchX
+              Why Choose Rexus AI
             </h2>
             <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
               Our platform offers numerous advantages for researchers, students,
@@ -375,15 +375,15 @@ const Page = () => {
             platform.
           </p>
 
-          <Link href="/gen">
-            <Button
-              size="lg"
-              className="rounded-full px-8 py-6 text-lg gap-2 group glow"
-            >
-              Start Generating Now
-              <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
-            </Button>
-          </Link>
+                     <Link href="/gen">
+             <Button
+               size="lg"
+               className="rounded-full px-8 py-6 text-lg gap-2 group glow hover:scale-105 transition-all duration-300"
+             >
+               Start Generating Now
+               <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
+             </Button>
+           </Link>
         </div>
         <p
           className={cn(

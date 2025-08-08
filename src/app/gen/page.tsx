@@ -246,7 +246,7 @@ const Index = () => {
       </main>
 
       <footer className="py-4 px-6 border-t text-center text-sm text-muted-foreground mt-10">
-        <p>ResearchX AI • Professional Document Generator</p>
+        <p>Rexus AI • Professional Document Generator</p>
       </footer>
     </div>
   );

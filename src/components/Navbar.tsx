@@ -11,12 +11,12 @@ const Navbar = () => {
         className="flex items-center justify-center gap-2 tracking-tight px-2 text-lg md:text-2xl"
       >
         <div className="size-8 md:size-10 rounded-full bg-gradient-to-bl from-primary to-amber-600"></div>
-        ResearchX
+        Rexus AI
       </Link>
       <div className="flex items-center justify-center gap-2 px-2">
         <ThemeToggle />
         <a
-          href="https://github.com/Xeven777/ai-research"
+          href="https://github.com/tejass21/Rexus-AI.git"
           target="_blank"
           rel="noopener noreferrer"
         >
